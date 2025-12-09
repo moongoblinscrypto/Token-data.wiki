@@ -1,15 +1,38 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><p data-path-to-node="4" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Motto: MoonGoblins (MOOG) — Making Our Own Growth</b></p><p data-path-to-node="5" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><span class="math-inline" data-math="MOOG" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">$MOOG$</span> is a <b style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">community-driven Solana token</b> built around organic growth and the MoonGoblins brand. We focus on building slowly and transparently, rejecting hype and unrealistic promises. It represents the <b style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Goblinverse</b>, a creative ecosystem connecting the token, NFTs, merch, and digital identity.</p><hr data-path-to-node="6" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><h2 data-path-to-node="7" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">🪙 Token &amp; Trading Information</h2><div class="horizontal-scroll-wrapper" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">
-Detail | Value
--- | --
-Token Name | MoonGoblins
-Symbol | MOOG
-Chain | Solana (SPL)
-Token Mint Address | 9s4HkvcwVMmGuS98FWH7DAuqo93woicQsMwf4D6MjZwW
-Official Trading Pair | MOOG/SOL on Raydium
-Pool ID | As3LVGczwcR4QZ9hQFCedV8gzQBiLutTXkCdZ8QGTaVz
-
-</div></body></html><!--EndFragment-->
-</body>
-</html>Motto: MoonGoblins (MOOG) — Making Our Own Growth$MOOG$ is a community-driven Solana token built around organic growth and the MoonGoblins brand. We focus on building slowly and transparently, rejecting hype and unrealistic promises. It represents the Goblinverse, a creative ecosystem connecting the token, NFTs, merch, and digital identity.🪙 Token & Trading InformationDetailValueToken NameMoonGoblinsSymbolMOOGChainSolana (SPL)Token Mint Address9s4HkvcwVMmGuS98FWH7DAuqo93woicQsMwf4D6MjZwWOfficial Trading Pair[MOOG/SOL on Raydium](https://raydium.io/swap/?inputMint=sol&outputMint=9s4HkvcwVMmGuS98FWH7DAuqo93woicQsMwf4D6MjZwW)Pool IDAs3LVGczwcR4QZ9hQFCedV8gzQBiLutTXkCdZ8QGTaVzNote: We do not promote price targets, pumps, or unrealistic promises. $MOOG$ is built organically, with growth stemming from community collaboration.🛡️ Core PhilosophyThe MoonGoblins project is founded on transparency and organic community building:Organic Growth: Growth comes from community members working together, not from paid promoters, advertisers, or raiding groups.No Speculation: We do not rely on hype or fake promises and do not encourage bot trading or volume manipulation.Liquidity Policy: We operate a single official pool and liquidity will be added gradually and transparently.🛠️ Official Project WalletsFor complete transparency, the official project wallets and their strict, non-selling purposes are outlined below. NONE of these wallets will be used to sell the $MOOG$ token.Pool Wallet (FsesHKo1h9nyGPMQMgyLtf4FtCPDU3EFzVfB3sbx8aug): Used only to add or manage liquidity. It never sells or trades.HOLD Wallet (BcsYBd2wAKeEM98gAyRkoQzdFshpfr1N3jRhYgyNyEku): The founder's original bag, committed for the long term. This wallet will never sell or be used for trading.Airdrop Wallet (3yYAguPeKpQUcWTfuJCeZXUH1S1B6QkPMyKof1SWqjJo): Used to distribute tokens to holders and supporters (outbound only).Treasury (9mSz4ZzNM6k73bdt4DrNDzUhUCaA5vTUQLRnPB5cUN3q): Used for NFT assets, partnerships, marketing, rewards, and future utilities. It supports the ecosystem, not price manipulation.🔗 Official Links & ResourcesPlatformLinkWebsitehttps://moongoblins.net/X (Twitter)https://x.com/MoongoblinscoinNFT Marketplacehttps://magiceden.us/marketplace/moogSolscanhttps://solscan.io/token/9s4HkvcwVMmGuS98FWH7DAuqo93woicQsMwf4D6MjZwWCoinMarketCaphttps://dex.coinmarketcap.com/token/solana/9s4HkvcwVMmGuS98FWH7DAuqo93woicQsMwf4D6MjZwW/GeckoTerminalhttps://www.geckoterminal.com/solana/pools/As3LVGczwcR4QZ9hQFCedV8gzQBiLutTXkCdZ8QGTaVz
+<h2>🪙 Token & Trading Information</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Detail</th>
+      <th>Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Token Name</td>
+      <td>MoonGoblins</td>
+    </tr>
+    <tr>
+      <td>Symbol</td>
+      <td>MOOG</td>
+    </tr>
+    <tr>
+      <td>Chain</td>
+      <td>Solana (SPL)</td>
+    </tr>
+    <tr>
+      <td>Token Mint Address</td>
+      <td><code>9s4HkvcwVMmGuS98FWH7DAuqo93woicQsMwf4D6MjZwW</code></td>
+    </tr>
+    <tr>
+      <td>Official Trading Pair</td>
+      <td><a href="https://raydium.io/swap/?inputMint=sol&outputMint=9s4HkvcwVMmGuS98FWH7DAuqo93woicQsMwf4D6MjZwW">MOOG/SOL on Raydium</a></td>
+    </tr>
+    <tr>
+      <td>Pool ID</td>
+      <td><code>As3LVGczwcR4QZ9hQFCedV8gzQBiLutTXkCdZ8QGTaVz</code></td>
+    </tr>
+  </tbody>
+</table>
+<p>
+  <strong>Note:</strong> We do not promote price targets, pumps, or unrealistic promises. $MOOG$ is built organically, with growth stemming from community collaboration.
+</p>
