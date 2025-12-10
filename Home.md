@@ -1,4 +1,4 @@
-<h2>🪙 Token & Trading Information</h2>
+<h2>Token & Trading Information</h2>
 <table>
   <thead>
     <tr>
