@@ -1,0 +1,1 @@
+"_**MoonGoblins**_ **$MOOG** is a community-driven project. Always conduct your own research **(DYOR)** before trading."
